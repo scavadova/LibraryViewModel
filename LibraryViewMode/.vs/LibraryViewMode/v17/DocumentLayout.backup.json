@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user1\\source\\repos\\LibraryViewMode\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{285A2FF3-8750-45E4-8DF3-0C2D5E1CD866}|LibraryViewMode\\LibraryViewMode.csproj|c:\\users\\user1\\source\\repos\\libraryviewmode\\libraryviewmode\\models\\teacher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{285A2FF3-8750-45E4-8DF3-0C2D5E1CD866}|LibraryViewMode\\LibraryViewMode.csproj|solutionrelative:libraryviewmode\\models\\teacher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{285A2FF3-8750-45E4-8DF3-0C2D5E1CD866}|LibraryViewMode\\LibraryViewModel.csproj|c:\\users\\user1\\source\\repos\\libraryviewmode\\libraryviewmode\\viewmodels\\libraryviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{285A2FF3-8750-45E4-8DF3-0C2D5E1CD866}|LibraryViewMode\\LibraryViewModel.csproj|solutionrelative:libraryviewmode\\viewmodels\\libraryviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{285A2FF3-8750-45E4-8DF3-0C2D5E1CD866}|LibraryViewMode\\LibraryViewMode.csproj|c:\\users\\user1\\source\\repos\\libraryviewmode\\libraryviewmode\\models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{285A2FF3-8750-45E4-8DF3-0C2D5E1CD866}|LibraryViewMode\\LibraryViewMode.csproj|solutionrelative:libraryviewmode\\models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{285A2FF3-8750-45E4-8DF3-0C2D5E1CD866}|LibraryViewMode\\LibraryViewMode.csproj|c:\\users\\user1\\source\\repos\\libraryviewmode\\libraryviewmode\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{285A2FF3-8750-45E4-8DF3-0C2D5E1CD866}|LibraryViewMode\\LibraryViewMode.csproj|solutionrelative:libraryviewmode\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LibraryViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\user1\\source\\repos\\LibraryViewMode\\LibraryViewMode\\ViewModels\\LibraryViewModel.cs",
+              "RelativeDocumentMoniker": "LibraryViewMode\\ViewModels\\LibraryViewModel.cs",
+              "ToolTip": "C:\\Users\\user1\\source\\repos\\LibraryViewMode\\LibraryViewMode\\ViewModels\\LibraryViewModel.cs",
+              "RelativeToolTip": "LibraryViewMode\\ViewModels\\LibraryViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-22T20:06:46.746Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Teacher.cs",
+              "DocumentMoniker": "C:\\Users\\user1\\source\\repos\\LibraryViewMode\\LibraryViewMode\\Models\\Teacher.cs",
+              "RelativeDocumentMoniker": "LibraryViewMode\\Models\\Teacher.cs",
+              "ToolTip": "C:\\Users\\user1\\source\\repos\\LibraryViewMode\\LibraryViewMode\\Models\\Teacher.cs",
+              "RelativeToolTip": "LibraryViewMode\\Models\\Teacher.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-22T19:58:58.205Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Book.cs",
+              "DocumentMoniker": "C:\\Users\\user1\\source\\repos\\LibraryViewMode\\LibraryViewMode\\Models\\Book.cs",
+              "RelativeDocumentMoniker": "LibraryViewMode\\Models\\Book.cs",
+              "ToolTip": "C:\\Users\\user1\\source\\repos\\LibraryViewMode\\LibraryViewMode\\Models\\Book.cs",
+              "RelativeToolTip": "LibraryViewMode\\Models\\Book.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-22T19:58:37.153Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\user1\\source\\repos\\LibraryViewMode\\LibraryViewMode\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "LibraryViewMode\\Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Users\\user1\\source\\repos\\LibraryViewMode\\LibraryViewMode\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "LibraryViewMode\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-22T19:56:20.569Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
